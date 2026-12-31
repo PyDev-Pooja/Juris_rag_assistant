@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "file_name": "table.png",
+    "file_format": "png",
+    "file_size_bytes": 123547,
+    "document_category": "unclassified",
+    "total_pages": 1,
+    "total_characters": 336,
+    "total_words": 58,
+    "document_id": "3967196d-81d5-4366-a6cf-c7f37695cc45",
+    "uploaded_at": "2026-09-29T07:08:34.505031+00:00"
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Table 1: Salt Concentration and Light Transmittance\nSalt\nTransmittance (%T)\nConcentration\n(%)\nTrial #1\nTrial #2\nTrial #3\nTrial #4\nTrial #5\n0\n77.23\n74.50\n64.88\n75.27\n54.66\n3\n85.23\n92.82\n78.91\n60.71\n57.96\n6\n88.39\n100.05\n73.66\n66.51\n64.54\n9\n80.71\n100.05\n68.29\n64.91\n52.96\n12\n82.66\n117.18\n71.01\n56.91\n46.95\n15\n72.55\n115.40\n65.72\n66.03\n55.38",
+      "extraction_tag": "standard",
+      "character_count": 336,
+      "word_count": 58
+    }
+  ],
+  "full_text": "Table 1: Salt Concentration and Light Transmittance\nSalt\nTransmittance (%T)\nConcentration\n(%)\nTrial #1\nTrial #2\nTrial #3\nTrial #4\nTrial #5\n0\n77.23\n74.50\n64.88\n75.27\n54.66\n3\n85.23\n92.82\n78.91\n60.71\n57.96\n6\n88.39\n100.05\n73.66\n66.51\n64.54\n9\n80.71\n100.05\n68.29\n64.91\n52.96\n12\n82.66\n117.18\n71.01\n56.91\n46.95\n15\n72.55\n115.40\n65.72\n66.03\n55.38"
+}
